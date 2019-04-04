@@ -2,7 +2,7 @@
 #### キャンペーン
 #### マーセナリ
 #### 装備
-* PAギア
+* [PAギア](https://github.com/edfgames2000/edfir/wiki/PAGear)
 * 武器
 * アイテム
 * G-L.I.A
