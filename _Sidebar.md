@@ -3,8 +3,8 @@
 #### マーセナリ
 #### 装備
 * [PAギア](https://github.com/edfgames2000/edfir/wiki/PAGear)
-* 武器
-* アイテム
+* [武器](https://github.com/edfgames2000/edfir/wiki/Weapon)
+* [アイテム](https://github.com/edfgames2000/edfir/wiki/Item)
 * G-L.I.A
 #### アグレッサー
 #### その他
